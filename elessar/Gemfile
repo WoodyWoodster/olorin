@@ -44,7 +44,7 @@ gem "blueprinter", "~> 1.1"
 gem "oj", "~> 3.16"
 
 # API documentation
-gem "rswag-api", "~> 2.15"
+gem "rswag-api", "~> 2.17"
 gem "rswag-ui", "~> 2.15"
 
 group :development, :test do
