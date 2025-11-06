@@ -58,6 +58,6 @@ group :development, :test do
   gem "rubocop-rails-omakase", require: false
 
   # API documentation specs
-  gem "rswag-specs", "~> 2.15"
+  gem "rswag-specs", "~> 2.17"
   gem "rspec-rails", "~> 7.0"
 end
